@@ -555,6 +555,7 @@ PRODUCT_COPY_FILES += \
     vendor/oppo/soda/proprietary/vendor/etc/qdcm_calib_data_ili9882n_90hz_inx_fhd_video_mode_dsi_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_ili9882n_90hz_inx_fhd_video_mode_dsi_panel.xml \
     vendor/oppo/soda/proprietary/vendor/etc/qdcm_calib_data_ili9882n_90hz_txd_fhd_video_mode_dsi_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_ili9882n_90hz_txd_fhd_video_mode_dsi_panel.xml \
     vendor/oppo/soda/proprietary/vendor/etc/qdcm_calib_data_nt36525_video_mode_dsi_truly_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_nt36525_video_mode_dsi_truly_panel.xml \
+    vendor/oppo/soda/proprietary/vendor/etc/qdcm_calib_data_nt36525b_90hz_inx_fhd_video_mode_dsi_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_nt36525b_90hz_inx_fhd_video_mode_dsi_panel.xml \
     vendor/oppo/soda/proprietary/vendor/etc/sec_config:$(TARGET_COPY_OUT_VENDOR)/etc/sec_config \
     vendor/oppo/soda/proprietary/vendor/etc/seccomp_policy/atfwd@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/atfwd@2.0.policy \
     vendor/oppo/soda/proprietary/vendor/etc/seccomp_policy/imsrtp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/imsrtp.policy \
